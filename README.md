@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/shubhamsaboo/">
+  <a href="https://www.linkedin.com/in/davidishami-d/">
     <img src="https://img.shields.io/badge/-Follow%20Shubham%20Saboo-blue?logo=linkedin&style=flat-square" alt="LinkedIn">
   </a>
   <a href="https://twitter.com/Saboo_Shubham_">
@@ -15,14 +15,14 @@
 
 <p align="center">
   <!-- Keep these links. Translations will automatically update with the README. -->
-  <a href="https://www.readme-i18n.com/Shubhamsaboo/awesome-llm-apps?lang=de">Deutsch</a> | 
-  <a href="https://www.readme-i18n.com/Shubhamsaboo/awesome-llm-apps?lang=es">Español</a> | 
-  <a href="https://www.readme-i18n.com/Shubhamsaboo/awesome-llm-apps?lang=fr">français</a> | 
-  <a href="https://www.readme-i18n.com/Shubhamsaboo/awesome-llm-apps?lang=ja">日本語</a> | 
-  <a href="https://www.readme-i18n.com/Shubhamsaboo/awesome-llm-apps?lang=ko">한국어</a> | 
-  <a href="https://www.readme-i18n.com/Shubhamsaboo/awesome-llm-apps?lang=pt">Português</a> | 
-  <a href="https://www.readme-i18n.com/Shubhamsaboo/awesome-llm-apps?lang=ru">Русский</a> | 
-  <a href="https://www.readme-i18n.com/Shubhamsaboo/awesome-llm-apps?lang=zh">中文</a>
+  <a href="https://www.readme-i18n.com/davidishami-d/awesome-llm-apps?lang=de">Deutsch</a> | 
+  <a href="https://www.readme-i18n.com/davidishami-d/awesome-llm-apps?lang=es">Español</a> | 
+  <a href="https://www.readme-i18n.com/davidishami-d/awesome-llm-apps?lang=fr">français</a> | 
+  <a href="https://www.readme-i18n.com/davidishami-d/awesome-llm-apps?lang=ja">日本語</a> | 
+  <a href="https://www.readme-i18n.com/davidishami-d/awesome-llm-apps?lang=ko">한국어</a> | 
+  <a href="https://www.readme-i18n.com/davidishami-d/awesome-llm-apps?lang=pt">Português</a> | 
+  <a href="https://www.readme-i18n.com/davidishami-d/awesome-llm-apps?lang=ru">Русский</a> | 
+  <a href="https://www.readme-i18n.com/davidishami-d/awesome-llm-apps?lang=zh">中文</a>
 </p>
 
 <hr/>
@@ -33,7 +33,7 @@ A curated collection of **Awesome LLM apps built with RAG, AI Agents, Multi-agen
 
 <p align="center">
   <a href="https://trendshift.io/repositories/9876" target="_blank">
-    <img src="https://trendshift.io/api/badge/repositories/9876" alt="Shubhamsaboo%2Fawesome-llm-apps | Trendshift" style="width: 250px; height: 55px;" />
+    <img src="https://trendshift.io/api/badge/repositories/9876" alt="davidishami-d%2Fawesome-llm-apps | Trendshift" style="width: 250px; height: 55px;" />
   </a>
 </p>
 
@@ -198,7 +198,7 @@ A curated collection of **Awesome LLM apps built with RAG, AI Agents, Multi-agen
 1. **Clone the repository** 
 
     ```bash 
-    git clone https://github.com/Shubhamsaboo/awesome-llm-apps.git 
+    git clone https://github.com/davidishami-d/awesome-llm-apps.git 
     ```
 
 2. **Navigate to the desired project directory**
@@ -218,6 +218,6 @@ A curated collection of **Awesome LLM apps built with RAG, AI Agents, Multi-agen
 
 ### <img src="https://cdn.simpleicons.org/github"  alt="github logo" width="25" height="20"> Thank You, Community, for the Support! 🙏
 
-[![Star History Chart](https://api.star-history.com/svg?repos=Shubhamsaboo/awesome-llm-apps&type=Date)](https://star-history.com/#Shubhamsaboo/awesome-llm-apps&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=davidishami-d/awesome-llm-apps&type=Date)](https://star-history.com/#davidishami-d/awesome-llm-apps&Date)
 
 🌟 **Don’t miss out on future updates! Star the repo now and be the first to know about new and exciting LLM apps with RAG and AI Agents.**
